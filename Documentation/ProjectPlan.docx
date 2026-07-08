@@ -1,0 +1,20 @@
+CSC 522 PROJECT
+
+Project Title:
+Book Information Storage and Retrieval System
+
+Topic:
+Books
+
+Objectives:
+1. Design a conventional database.
+2. Build a website for searching books.
+3. Evaluate the Information Storage and Retrieval system.
+
+Technology Stack:
+- LibreOffice(Conv. Database)
+- React.js
+- Node.js
+- Express
+- SQLite
+- VS Code

@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Book Inventory",
+            "database": "book_inventory.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
